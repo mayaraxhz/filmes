@@ -1,0 +1,8 @@
+<h2> {{ filme.nome}} </h2>
+
+<a href="{% url 'filme_update' filme.pk %}">Editar filme</a>
+<a href="{% url 'filme_delete' filme.pk %}">Remover filme</a>
+
+<p> {{ filme.descricao }} </p>
+<p> {{ filme.produtor }} </p>
+<p> {{ filme.ano_lancamento }} </p>

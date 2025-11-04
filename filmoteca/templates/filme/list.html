@@ -1,0 +1,10 @@
+<h2> Lista de Filmes </h2>
+<a href="{% url 'filme_create' %}">Adicionar filme</a>
+<ul>
+    {% for p in filme %}
+        <a href="{% url 'filme_detail' p.pk %}"><li>{{ p.nome }}</li></a>
+    {% empty %}
+        <li>Nenhum filme cadastrado</li>
+    {% endfor %}
+
+</ul>

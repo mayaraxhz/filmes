@@ -1,0 +1,5 @@
+<h3> Deseja realmente excluir "{{ object }}"? </h3>
+<form method="post"> {% csrf_token %}
+    <button type="submit">Excluir</button>
+    <a href="'{% url 'filme_list' %}">Cancelar</a>
+</form>
